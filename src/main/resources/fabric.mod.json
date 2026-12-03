@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "removetooexpensive",
+  "version": "${version}",
+  "name": "Remove Too Expensive",
+  "description": "Removes the anvil's \"Too Expensive!\" limit. Anvil costs max out at 50 levels, so repairs and enchanting always stay possible.",
+  "authors": [
+    "ZanPro"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.zanpro.removetooexpensive.RemoveTooExpensive"
+    ]
+  },
+  "mixins": [
+    "removetooexpensive.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25"
+  },
+  "breaks": {
+    "mr_disable_tooexpensive": "*"
+  }
+}
