@@ -2,7 +2,7 @@
 
 Anvils never show "Too Expensive!". Anvil costs cap at **50 levels**, so repairs and enchanting always stay possible.
 
-Fabric mod for **Minecraft Java 26.4** (this branch is built against **26.4-pre-3**), version **1.2.0+26.4-pre3**. The 26.3 version (1.1.0) is on the `main` branch. Does not need Fabric API. Install on both the client and the server.
+Fabric mod for **Minecraft Java 26.4** (this branch is built against the **26.4** release), version **1.2.0**. The 26.3 version (1.1.0) is on the `main` branch. Does not need Fabric API. Install on both the client and the server.
 
 - Renaming and combining cost at most 50 levels instead of hitting the vanilla limit of 40.
 - When the left slot holds a **stack** of items, the vanilla rules apply unchanged.
